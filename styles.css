@@ -1,0 +1,29 @@
+h1 {
+    color: #100808;
+    text-align: center;
+
+}
+
+h2 {
+    text-align: center;
+    color: #ba4b4b;
+    border-bottom: 2px solid #a29110;
+    padding-bottom: 5px;
+}
+p{
+    text-align: center;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%; 
+    height: auto; 
+    border-radius: 10px; 
+    margin-top: 10px; 
+}
+.food-image {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
